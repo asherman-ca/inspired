@@ -1,0 +1,10 @@
+{
+	"modid": "inspired",
+	"name": "Inspired",
+	"author_list": ["asher"],
+	"description": "Uses token prediction to rank card choices and provide explanations",
+	"version": "1.0.0",
+	"sts_version": "12-22-2020",
+	"mts_version": "3.30.0",
+	"dependencies": ["basemod"]
+}

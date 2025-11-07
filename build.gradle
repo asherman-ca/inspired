@@ -1,0 +1,11 @@
+dependencies {
+    implementation 'com.megacrit.cardcrawl:SlayTheSpire:1.0.0'
+    implementation 'com.evacipated.cardcrawl.modthespire:ModTheSpire:5.0.0'
+    implementation 'basemod:BaseMod:5.0.0'
+    
+    // HTTP client for OpenAI API
+    implementation 'com.squareup.okhttp3:okhttp:4.11.0'
+    
+    // JSON parsing
+    implementation 'com.google.code.gson:gson:2.10.1'
+}
